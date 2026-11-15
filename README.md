@@ -48,6 +48,8 @@ Know of an awesome list that would fit in this section? [Help add it!](https://g
 * [Kubernetes](https://github.com/ramitsurana/awesome-kubernetes) - A bountiful resource to begin orchestrating containerized applications with Kubernetes.
 
 ## Awesome Tool, Framework, and Protocol Lists
+
+- [No Stairs Please MCP](https://nostairsplease.com/mcp) - Remote Model Context Protocol (MCP) server for querying 2,200+ North American live-music venues and booking contacts.
 Know of an awesome list that would fit in this section? [Help add it!](https://github.com/bnb/awesome-awesome-nodejs/issues/new)
 
 * [Electron](https://github.com/sindresorhus/awesome-electron) - A suite of of resources for building with [Electron](electron.atom.io).
