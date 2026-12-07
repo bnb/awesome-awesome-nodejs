@@ -58,6 +58,7 @@ Know of an awesome list that would fit in this section? [Help add it!](https://g
 * [ESLint](https://github.com/dustinspecker/awesome-eslint) - List around everything ESLint. You should be linting if you're not already 😉
 * [TypeScript](https://github.com/dzharii/awesome-typescript) - Everything TypeScript, including essential resources, plugins, and tools.
 * [Maintenance Modules](https://github.com/maxogden/maintenance-modules) - _Tiny_ set of mostly tiny modules, all built to improve the experience of developing and maintaining modules.
+* [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 17M+ structured CSV datasets via REST API and MCP.
 
 ## Awesome Ecosystem Lists
 These are lists that don't necessarily fit in one of the above categories, but 
